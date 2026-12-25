@@ -1,0 +1,21 @@
+# only code, fonts and the made-up demo person belong in this repo:
+# no photos, portraits or videos of real people
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.mp4
+*.mov
+*.zip
+!assets/demo_person.png
+!assets/demo_face_mask.png
+!docs/demo.png
+
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.venv/
+venv/
+.env*
